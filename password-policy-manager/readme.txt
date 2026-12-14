@@ -5,9 +5,9 @@ Contributors: miniOrange
 Tags:  Reset Password, Password Security, Strong password, Secure Password, Password strength
 Donate link: https://miniorange.com
 Requires at least: 5.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 5.3.0
-Stable tag: 2.0.8
+Stable tag: 2.0.9
 License: Expat
 License URI: https://plugins.miniorange.com/mit-license
 
@@ -157,6 +157,9 @@ If a user hasn't logged in yet, they will be prompted to change their password d
 
 == Changelog ==
 
+= 2.0.9 =
+* Compatibility with WordPress 7.2
+
 = 2.0.8 =
 * Compatibility with WordPress 7.1
 
@@ -300,6 +303,9 @@ Password policy manager with the basic password management system adding feedbac
 Password policy manager to force users to password change, strong passwords to maintain high security of the website.
 
 ==  Upgrade Notice  ==
+
+= 2.0.9 =
+* Compatibility with WordPress 7.2
 
 = 2.0.0 =
 
